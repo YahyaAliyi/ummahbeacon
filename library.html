@@ -4,20 +4,20 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Ummah Beacon – Islamic Guides Library</title>
-<meta name="description" content="Browse ten free Islamic guides in PDF and eBook formats covering faith, family, character, ethical business, finance, leadership, and community service."/>
+<meta name="description" content="Browse fourteen free Islamic guides in PDF and eBook formats covering faith, family, character, ethical business, finance, leadership, and community service."/>
 <link rel="canonical" href="https://www.ummahbeacon.com/library.html"/>
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="Ummah Beacon"/>
 <meta property="og:url" content="https://www.ummahbeacon.com/library.html"/>
 <meta property="og:title" content="Ummah Beacon – Islamic Guides Library"/>
-<meta property="og:description" content="Browse ten free Islamic guides in PDF and eBook formats covering faith, family, character, ethical business, finance, leadership, and community service."/>
+<meta property="og:description" content="Browse fourteen free Islamic guides in PDF and eBook formats covering faith, family, character, ethical business, finance, leadership, and community service."/>
 <meta property="og:image" content="https://www.ummahbeacon.com/ummah-beacon-social.jpg"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
 <meta property="og:image:alt" content="Ummah Beacon founder Yahya Aliyyi beside the message: Grow in faith. Lead with integrity. Build for the Ummah."/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Ummah Beacon – Islamic Guides Library"/>
-<meta name="twitter:description" content="Browse ten free Islamic guides in PDF and eBook formats covering faith, family, character, ethical business, finance, leadership, and community service."/>
+<meta name="twitter:description" content="Browse fourteen free Islamic guides in PDF and eBook formats covering faith, family, character, ethical business, finance, leadership, and community service."/>
 <meta name="twitter:image" content="https://www.ummahbeacon.com/ummah-beacon-social.jpg"/>
 
 <style>
@@ -237,11 +237,12 @@ body {
 .card-icon { font-size: 44px; margin-bottom: 12px; filter: drop-shadow(0 2px 6px rgba(0,0,0,0.2)); }
 .card-cover-title {
   font-family: 'Playfair Display', serif;
-  font-size: 16px;
+  font-size: 17px;
   color: white;
   text-align: center;
   line-height: 1.3;
-  font-weight: 700;
+  font-weight: 900;
+  letter-spacing: 0.4px;
   position: relative;
   z-index: 1;
   text-shadow: 0 1px 4px rgba(0,0,0,0.3);
@@ -255,10 +256,21 @@ body {
 }
 .card-desc {
   font-size: 14px;
-  color: #666;
-  line-height: 1.6;
+  color: #2f2f2f;
+  line-height: 1.65;
   flex: 1;
   margin-bottom: 18px;
+  background: linear-gradient(135deg, #EFF7F0 0%, #FFF8E1 100%);
+  border-left: 4px solid var(--gold);
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+.card-desc strong {
+  color: var(--dg);
+  font-weight: 800;
+}
+.card-body {
+  background: linear-gradient(180deg, #FFFFFF 0%, #F7FBF7 100%);
 }
 .card-tag {
   display: inline-block;
@@ -354,7 +366,9 @@ body {
 .more-card{background:#fff;border-radius:16px;padding:24px;box-shadow:0 6px 24px rgba(0,0,0,.10);border-top:5px solid var(--gold);display:flex;flex-direction:column;transition:transform .25s}
 .more-card:hover{transform:translateY(-6px)}
 .more-card h3{font-family:'Playfair Display',serif;color:var(--dg);font-size:18px;margin-bottom:8px}
-.more-card p{font-size:14px;color:#666;line-height:1.6;flex:1;margin-bottom:16px}
+.more-card p{font-size:14px;color:#2f2f2f;line-height:1.65;flex:1;margin-bottom:16px;background:linear-gradient(135deg,#FFF8E1 0%,#EFF7F0 100%);border-left:4px solid var(--gold);border-radius:10px;padding:12px 14px}
+.more-card p strong{color:var(--dg);font-weight:800}
+.more-card h3{font-weight:900}
 .soon-sec{max-width:1260px;margin:0 auto;padding:0 24px 70px;display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .soon{background:linear-gradient(150deg,var(--dg),var(--navy));color:#fff;border-radius:18px;padding:30px}
 .soon h3{font-family:'Playfair Display',serif;color:var(--gold);font-size:20px;margin-bottom:6px}
@@ -364,6 +378,18 @@ body {
 .soon li:before{content:'';position:absolute;left:2px;top:14px;width:7px;height:7px;background:var(--gold);transform:rotate(45deg)}
 .soon a{display:inline-block;background:var(--gold);color:var(--dg);font-weight:700;font-size:13px;padding:10px 20px;border-radius:10px;text-decoration:none}
 @media(max-width:700px){.soon-sec{grid-template-columns:1fr}}
+
+.subscribe-sec{max-width:1260px;margin:0 auto;padding:0 24px 70px}
+.subscribe-box{background:linear-gradient(150deg,var(--dg),var(--navy));color:#fff;border-radius:18px;padding:36px 32px;text-align:center;border-top:5px solid var(--gold)}
+.subscribe-box h2{font-family:'Playfair Display',serif;color:var(--gold);font-size:26px;margin-bottom:10px}
+.subscribe-box p{font-size:15px;color:rgba(255,255,255,.88);line-height:1.7;max-width:720px;margin:0 auto 24px}
+.subscribe-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.subscribe-actions a{flex:1 1 200px;max-width:260px;padding:13px 18px;border-radius:10px;font-weight:700;font-size:14px;text-decoration:none;display:inline-block}
+.subscribe-email{background:var(--gold);color:var(--dg)}
+.subscribe-tg{background:#0088cc;color:#fff}
+.subscribe-wa{background:#25D366;color:#111}
+.subscribe-note{font-size:12.5px;opacity:.75;margin-top:16px}
+@media(max-width:600px){.subscribe-actions{flex-direction:column;align-items:stretch}.subscribe-actions a{max-width:none}}
 </style>
 </head>
 <body>
@@ -410,7 +436,7 @@ body {
       </div>
       <div class="card-body">
         <span class="card-tag">Business</span>
-        <p class="card-desc">Master the principles of ethical business according to Islamic Shariah. Conduct honest, transparent, and blessed trade that pleases Allah.</p>
+        <p class="card-desc"><strong>Want trade that pleases Allah even when others cut corners? Learn honest pricing, fair dealing and trust that brings barakah to your work.</strong></p>
         <div class="card-btns">
           <a href="guide-01-islamic-business-ethics.pdf" class="btn btn-pdf" download>📄 PDF</a>
           <a href="guide-01-ebook.html" class="btn btn-ebook">📖 E-Book</a>
@@ -427,7 +453,7 @@ body {
       </div>
       <div class="card-body">
         <span class="card-tag">Finance</span>
-        <p class="card-desc">Build wealth the Islamic way. Understand halal investing, Zakat, and financial planning rooted in the Quran and Sunnah.</p>
+        <p class="card-desc"><strong>Confused about halal investing and zakat? Learn clear steps to earn, save and give the Islamic way with confidence.</strong></p>
         <div class="card-btns">
           <a href="guide-02-halal-financial-literacy.pdf" class="btn btn-pdf" download>📄 PDF</a>
           <a href="guide-02-ebook.html" class="btn btn-ebook">📖 E-Book</a>
@@ -444,7 +470,7 @@ body {
       </div>
       <div class="card-body">
         <span class="card-tag">Family</span>
-        <p class="card-desc">Strengthen family bonds rooted in Islamic principles. Build a household filled with mercy, love, and the guidance of the Quran.</p>
+        <p class="card-desc"><strong>Want a home filled with mercy and calm? Learn practical Qur'an-based habits that strengthen love and respect in the family.</strong></p>
         <div class="card-btns">
           <a href="guide-03-islamic-family-values.pdf" class="btn btn-pdf" download>📄 PDF</a>
           <a href="guide-03-ebook.html" class="btn btn-ebook">📖 E-Book</a>
@@ -461,7 +487,7 @@ body {
       </div>
       <div class="card-body">
         <span class="card-tag">Character</span>
-        <p class="card-desc">Develop the akhlaq of the Prophet ﷺ. Transform yourself into a beacon of light through spiritual growth and self-discipline.</p>
+        <p class="card-desc"><strong>Want akhlaq like the Prophet's ﷺ in daily life? Learn small, steady steps for self-discipline and noble character.</strong></p>
         <div class="card-btns">
           <a href="guide-04-islamic-character-development.pdf" class="btn btn-pdf" download>📄 PDF</a>
           <a href="guide-04-ebook.html" class="btn btn-ebook">📖 E-Book</a>
@@ -478,7 +504,7 @@ body {
       </div>
       <div class="card-body">
         <span class="card-tag">Community</span>
-        <p class="card-desc">Make a difference in your community. Learn how to serve others and build strong, compassionate communities as an act of ibadah.</p>
+        <p class="card-desc"><strong>Want to make a real difference nearby? Learn how to serve others as ibadah and build compassionate, strong communities.</strong></p>
         <div class="card-btns">
           <a href="guide-05-community-service.pdf" class="btn btn-pdf" download>📄 PDF</a>
           <a href="guide-05-ebook.html" class="btn btn-ebook">📖 E-Book</a>
@@ -495,7 +521,7 @@ body {
       </div>
       <div class="card-body">
         <span class="card-tag">Zakat</span>
-        <p class="card-desc">Master the Islamic obligation of Zakat. Learn how to calculate and distribute charity to purify your wealth and help the needy.</p>
+        <p class="card-desc"><strong>Unsure how to calculate zakat correctly? Learn clear rules to purify your wealth and reach the needy with dignity.</strong></p>
         <div class="card-btns">
           <a href="guide-06-zakat-guide.pdf" class="btn btn-pdf" download>📄 PDF</a>
           <a href="guide-06-ebook.html" class="btn btn-ebook">📖 E-Book</a>
@@ -512,7 +538,7 @@ body {
       </div>
       <div class="card-body">
         <span class="card-tag">Parenting</span>
-        <p class="card-desc">Raise righteous, compassionate, disciplined, and faithful children using the Prophet's ﷺ approach to parenting.</p>
+        <p class="card-desc"><strong>Want to raise righteous, confident children? Learn the Prophet's ﷺ gentle, firm approach to parenting.</strong></p>
         <div class="card-btns">
           <a href="guide-07-islamic-parenting.pdf" class="btn btn-pdf" download>📄 PDF</a>
           <a href="guide-07-ebook.html" class="btn btn-ebook">📖 E-Book</a>
@@ -529,7 +555,7 @@ body {
       </div>
       <div class="card-body">
         <span class="card-tag">Duas</span>
-        <p class="card-desc">Connect with Allah daily. Learn essential duas and spiritual practices to strengthen your faith and find peace in all circumstances.</p>
+        <p class="card-desc"><strong>Starting your day disconnected? Learn essential duas and small daily practices for peace and closeness to Allah.</strong></p>
         <div class="card-btns">
           <a href="guide-08-daily-duas.pdf" class="btn btn-pdf" download>📄 PDF</a>
           <a href="guide-08-daily-duas.html" class="btn btn-ebook">📖 E-Book</a>
@@ -546,7 +572,7 @@ body {
       </div>
       <div class="card-body">
         <span class="card-tag">Negotiation</span>
-        <p class="card-desc">Negotiate with integrity. Master Islamic principles of fair dealing and ethical negotiation for blessed and lasting agreements.</p>
+        <p class="card-desc"><strong>Does negotiation feel win-lose? Learn Islamic fair dealing that protects trust and leads to blessed, lasting agreements.</strong></p>
         <div class="card-btns">
           <a href="guide-09-business-negotiation.pdf" class="btn btn-pdf" download>📄 PDF</a>
           <a href="guide-09-ebook.html" class="btn btn-ebook">📖 E-Book</a>
@@ -563,7 +589,7 @@ body {
       </div>
       <div class="card-body">
         <span class="card-tag">Ramadan</span>
-        <p class="card-desc">Maximise the holy month. Spiritually transform during Ramadan and carry its blessings through the entire year insha'Allah.</p>
+        <p class="card-desc"><strong>Want Ramadan that stays with you all year? Learn how to make the most of the month and carry its light beyond Ramadan, insha'Allah.</strong></p>
         <div class="card-btns">
           <a href="guide-10-ramadan-guide.pdf" class="btn btn-pdf" download>📄 PDF</a>
           <a href="guide-10-ebook.html" class="btn btn-ebook">📖 E-Book</a>
@@ -584,10 +610,10 @@ body {
 <section class="more-sec">
   <h2 class="grid-title">📘 Available Now — More Free Resources</h2>
   <div class="more-grid">
-    <div class="more-card"><h3>Halal Digital Launch Checklist</h3><p>A practical, free PDF for an ethical digital-business launch.</p><div class="card-btns"><a href="halal-digital-launch-checklist.pdf" class="btn btn-pdf" download>📄 PDF</a></div></div>
-    <div class="more-card"><h3>The Barakah Blueprint</h3><p>A free PDF guide from Ummah Beacon.</p><div class="card-btns"><a href="the-barakah-blueprint.pdf" class="btn btn-pdf" download>📄 PDF</a></div></div>
-    <div class="more-card"><h3>Amanah in Leadership</h3><p>A practical guide to trustworthy leadership across family, community, public life, and business.</p><div class="card-btns"><a href="amanah-in-leadership.pdf" class="btn btn-pdf" download>📄 PDF</a></div></div>
-    <div class="more-card"><h3>Amanah in Everyday Work</h3><p>A practical guide to honoring trust at work through honesty, care, fairness, and making things right.</p><div class="card-btns"><a href="amanah-in-everyday-work.pdf" class="btn btn-pdf" download>📄 PDF</a></div></div>
+    <div class="more-card"><h3>Halal Digital Launch Checklist</h3><p>Starting an online halal business? <strong>Use this free checklist to launch with integrity, avoid common mistakes and save weeks of guessing.</strong></p><div class="card-btns"><a href="halal-digital-launch-checklist.pdf" class="btn btn-pdf" download>📄 PDF</a></div></div>
+    <div class="more-card"><h3>The Barakah Blueprint</h3><p>Want success with barakah, not just numbers? <strong>Learn the seven spiritual secrets behind multiplied, blessed success.</strong></p><div class="card-btns"><a href="the-barakah-blueprint.pdf" class="btn btn-pdf" download>📄 PDF</a></div></div>
+    <div class="more-card"><h3>Amanah in Leadership</h3><p>Does authority feel heavy? <strong>Learn how to lead family, work and community with trust, justice and care.</strong></p><div class="card-btns"><a href="amanah-in-leadership.pdf" class="btn btn-pdf" download>📄 PDF</a></div></div>
+    <div class="more-card"><h3>Amanah in Everyday Work</h3><p>Does work feel like just earning? <strong>Learn how honesty, protecting trust and making things right make everyday work an ibadah.</strong></p><div class="card-btns"><a href="amanah-in-everyday-work.pdf" class="btn btn-pdf" download>📄 PDF</a></div></div>
   </div>
 </section>
 <section class="soon-sec">
@@ -598,6 +624,21 @@ body {
 </section>
 
 <!-- ── FOOTER ── -->
+
+<!-- ── SUBSCRIBE ── -->
+<section class="subscribe-sec">
+  <div class="subscribe-box">
+    <h2>📩 Get the next free guide first</h2>
+    <p>Join our email list and Telegram / WhatsApp updates. No spam, only beneficial reading.</p>
+    <div class="subscribe-actions">
+      <a class="subscribe-email" href="index.html#subscribe">Subscribe by email</a>
+      <a class="subscribe-tg" href="https://t.me/+BmiXfv_vvxsxZjJk" target="_blank" rel="noopener noreferrer">📢 Join Telegram Channel</a>
+      <a class="subscribe-wa" href="https://chat.whatsapp.com/CTbLLm1CDsHEgV2DvrSs5z" target="_blank" rel="noopener noreferrer">💬 Join WhatsApp Community</a>
+    </div>
+    <p class="subscribe-note">You can unsubscribe at any time. We only share what benefits you.</p>
+  </div>
+</section>
+
 <footer class="footer">
   <p><a href="index.html" style="color:var(--gold);font-weight:700;text-decoration:none">🏠 Return to Homepage</a></p>
   <strong>Ummah Beacon</strong> — Becoming Light for the Muslim Ummah
