@@ -1,5 +1,54 @@
-# Ummah Beacon SEO and Security Configuration
+# Ummah Beacon — robots.txt
+# Allows AI assistants and search engines to read and recommend the site,
+# while still blocking private folders and spam scrapers.
 
+# AI assistants & search — allow reading
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: MistralAI-Training
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+# General crawlers — allow reading, protect private folders
 User-agent: *
 Allow: /
 Disallow: /.git
@@ -12,7 +61,6 @@ Disallow: /admin
 Disallow: /*?*print=
 Disallow: /*?*debug=
 
-# Specific crawlers
 User-agent: AdsBot-Google
 Allow: /
 
@@ -20,14 +68,32 @@ User-agent: MJ12bot
 Crawl-delay: 1
 Allow: /
 
+# Spam / aggressive scrapers — keep blocked
+User-agent: Bytespider
+Disallow: /
+
+User-agent: Diffbot
+Disallow: /
+
+User-agent: omgili
+Disallow: /
+
+User-agent: PetalBot
+Disallow: /
+
 User-agent: SemrushBot
 Disallow: /
 
 User-agent: DotBot
 Disallow: /
 
+User-agent: AwarioSmartBot
+Disallow: /
+
+User-agent: AwarioRssBot
+Disallow: /
+
 # Sitemap
 Sitemap: https://www.ummahbeacon.com/sitemap.xml
-# Crawl delay
+
 Crawl-delay: 1
-Request-rate: 1/1s
